@@ -36,7 +36,9 @@ REQUIRED_PACKAGES = {
     "Pillow": "PIL",
     "opencv-python": "cv2",
     "pyngrok": "pyngrok",
-    "requests": "requests"
+    "requests": "requests",
+    "pycryptodome": "Crypto",
+    "pywin32": "win32crypt"
 }
 
 def install_all_dependencies():
